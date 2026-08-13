@@ -1,0 +1,1 @@
+web: flet run --server --port $PORT tutucan
